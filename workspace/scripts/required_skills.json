@@ -1,0 +1,32 @@
+{
+  "note": "TRAE 挂载清单：27 个上游技能来自本仓库 skills/engineering 与 skills/productivity（bucket 布局，由 setup.sh / setup.cmd 逐个链接到 .trae/skills/<name>）。新增正式技能后在此数组登记一行；required=true 的技能由 bootstrap_skills.py --verify 校验在岗。roles 用于按角色过滤。",
+  "skills": [
+    {"name": "ask-matt", "required": true, "roles": ["dev", "readonly"], "purpose": "工程：按情境推荐技能与流程（技能路由器）"},
+    {"name": "setup-matt-pocock-skills", "required": true, "roles": ["dev"], "purpose": "工程：仓库级工程技能配置（issue tracker / triage 标签 / domain docs）"},
+    {"name": "grill-with-docs", "required": true, "roles": ["dev"], "purpose": "工程：仓库内需求访谈 + 术语与 ADR 沉淀"},
+    {"name": "triage", "required": true, "roles": ["dev"], "purpose": "工程：issue 分流状态机与可执行 issue 生成"},
+    {"name": "improve-codebase-architecture", "required": true, "roles": ["dev"], "purpose": "工程：架构深化机会巡检"},
+    {"name": "tdd", "required": true, "roles": ["dev"], "purpose": "工程：测试驱动开发红绿循环与好测试/坏测试准则"},
+    {"name": "to-spec", "required": true, "roles": ["dev"], "purpose": "工程：把已澄清需求整理成 spec 并发布到配置的 tracker"},
+    {"name": "to-tickets", "required": true, "roles": ["dev"], "purpose": "工程：拆 tracer-bullet tickets 并声明阻塞边"},
+    {"name": "wayfinder", "required": true, "roles": ["dev"], "purpose": "工程：超大模糊任务决策地图与逐项收敛"},
+    {"name": "implement", "required": true, "roles": ["dev"], "purpose": "工程：按 ticket/spec 实施（tdd + code-review）"},
+    {"name": "implement-spec", "required": true, "roles": ["dev"], "purpose": "工程：整 spec 任务图 frontier 并行实施"},
+    {"name": "prototype", "required": true, "roles": ["dev"], "purpose": "工程：一次性原型验证状态模型或 UI 方案"},
+    {"name": "research", "required": true, "roles": ["dev", "readonly"], "purpose": "工程：一手资料调研并产出带引用笔记"},
+    {"name": "domain-modeling", "required": true, "roles": ["dev", "readonly"], "purpose": "工程：领域建模、术语表 GLOSSARY 与 ADR"},
+    {"name": "codebase-design", "required": true, "roles": ["dev"], "purpose": "工程：深模块词汇、接口/seam 设计与设计评审"},
+    {"name": "code-review", "required": true, "roles": ["dev"], "purpose": "工程：双轴审查（Standards + Spec）"},
+    {"name": "pr", "required": true, "roles": ["dev"], "purpose": "工程：PR/MR 描述（最小可视化摘要 + 证据 + 合并风险）"},
+    {"name": "retro", "required": true, "roles": ["dev"], "purpose": "工程：会话复盘并改进代理环境"},
+    {"name": "wizard", "required": true, "roles": ["dev"], "purpose": "工程：生成交互式 bash 向导处理仅人可做的步骤"},
+    {"name": "diagnosing-bugs", "required": true, "roles": ["dev"], "purpose": "工程：疑难缺陷排查（红回路→最小复现→假设→修复→回归）"},
+    {"name": "grill-me", "required": true, "roles": ["dev"], "purpose": "生产力：轻量方案拷问（不绑定仓库文档）"},
+    {"name": "grilling", "required": true, "roles": ["dev"], "purpose": "生产力：设计树/前沿分轮提问基础访谈"},
+    {"name": "handoff", "required": true, "roles": ["dev", "readonly"], "purpose": "生产力：压缩会话为可携带交接文档"},
+    {"name": "teach", "required": true, "roles": ["dev", "readonly"], "purpose": "生产力：多会话概念教学工作区"},
+    {"name": "to-questionnaire", "required": true, "roles": ["dev", "readonly"], "purpose": "生产力：把待决问题转成给他人填写的问卷"},
+    {"name": "wait-what", "required": true, "roles": ["dev", "readonly"], "purpose": "生产力：用上下文与术语重述未听懂的消息"},
+    {"name": "writing-for-agents", "required": true, "roles": ["dev", "readonly"], "purpose": "生产力：面向代理的写作纪律"}
+  ]
+}

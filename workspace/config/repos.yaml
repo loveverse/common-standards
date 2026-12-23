@@ -1,0 +1,32 @@
+# 业务仓库清单模板（按项目实际增删；可与 .trae/project_memory.md「Git 仓库清单」保持一致）
+# 字段语义：
+#   name           仓库名
+#   path           工作区根下相对路径（业务仓库统一放 repos/）
+#   type           backend / frontend / config
+#   lang           主要语言
+#   baseline       开发基线分支（功能分支从它拉出）
+#   default_branch 远程默认分支
+#   pipelineId     平台流水线 ID（可选，用于查生产分支）
+#   desc           一句话职责
+#   url            git 仓库地址
+
+repos:
+  - name: <repo-name>
+    path: repos/<repo-name>
+    type: backend
+    lang: java
+    baseline: develop
+    default_branch: develop
+    pipelineId: ""
+    desc: <一句话职责>
+    url: <git 仓库地址>
+
+  - name: <agent-config-repo>
+    path: <agent-config-repo>
+    type: config
+    lang: markdown/python
+    baseline: master
+    default_branch: master
+    pipelineId: ""
+    desc: AI 工作区配置仓库（skills 技能 + workspace 规则/模板/脚本）
+    url: <git 仓库地址>

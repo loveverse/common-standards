@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "tier": "small",
+  "tier_label": "小型项目",
+  "detected_tier": "small",
+  "reason": "仓库 1 个、源码文件 1 个、代码行 157 行 → 命中 small（≤1 仓且 ≤300 文件且 ≤3 万行）",
+  "updated_at": "2026-12-23",
+  "stats": {
+    "repo_count": 1,
+    "source_files": 1,
+    "total_lines": 157,
+    "languages": {
+      "shell": {
+        "files": 1,
+        "lines": 157
+      }
+    },
+    "repos": [
+      {
+        "name": "skills",
+        "path": ".",
+        "source_files": 1,
+        "lines": 157,
+        "languages": {
+          "shell": {
+            "files": 1,
+            "lines": 157
+          }
+        }
+      }
+    ]
+  },
+  "repos": []
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Grill with Docs"
+  short_description: "追问打磨设计并沉淀文档"
+policy:
+  allow_implicit_invocation: false

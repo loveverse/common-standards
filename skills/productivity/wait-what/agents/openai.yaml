@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wait What"
+  short_description: "换种更易懂的方式重讲上一条"
+policy:
+  allow_implicit_invocation: false

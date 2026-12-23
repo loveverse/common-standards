@@ -1,0 +1,5 @@
+interface:
+  display_name: "Implement Spec"
+  short_description: "用代码实现 /to-spec 与 /to-tickets 的产出"
+policy:
+  allow_implicit_invocation: false
